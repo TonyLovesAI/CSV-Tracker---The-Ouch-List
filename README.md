@@ -3,6 +3,8 @@
 **Live CVE dashboard that runs on your own PC.**
 *ViBe C0ded by sL4sha*
 
+![The Ouch List in action](the_ouch_list_demo.gif)
+
 The Ouch List shows newly published vulnerabilities (CVEs) as they come in. For each one it shows the CVSS score, the affected platform, a one-line TL;DR, whether it's being exploited in the wild, and whether public proof-of-concept (PoC) exploit code exists. It uses a black and orange wireframe theme, and new CVEs drop in at the top while the list slowly scrolls down.
 
 ---
